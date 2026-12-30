@@ -1,6 +1,7 @@
 
 import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { createPortal } from 'react-dom';
+import { Analytics } from '@vercel/analytics/react';
 import type { MapTheme, OutputFormat, RegionMode, Workflow, GeoJSONFeature, GeoJSONFeatureCollection } from './types';
 import { ensureShpWrite, ensureTerraformerWKT, ensureToKml } from './services/scriptLoader';
 import { saveLocalProject, publishProject, getProjectsMetadata, getProjectContent, updateProjectName, deleteProject, ProjectMetadata } from './services/storage';
@@ -1251,6 +1252,7 @@ const App: React.FC = () => {
             )}
           </main>
       </div>
+      <Analytics />
     </div>
   );
 };
