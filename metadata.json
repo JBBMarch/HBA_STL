@@ -1,0 +1,5 @@
+{
+  "name": "HB&A 11.26",
+  "description": "An interactive web application to create, buffer, and export geographic zones. Define routes from Google Maps URLs, draw them manually, or find regions by name. Apply buffers and download the resulting geometry in various formats like GeoJSON, KML, or Shapefile.",
+  "requestFramePermissions": []
+}
